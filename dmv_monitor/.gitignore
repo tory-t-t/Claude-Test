@@ -1,0 +1,6 @@
+seen_slots.json
+seen_slots.broken_alert
+dmv_monitor.log
+last_failure.png
+__pycache__/
+*.pyc
